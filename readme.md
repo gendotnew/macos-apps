@@ -104,6 +104,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Flume](https://flumeapp.com/)
 - [GIF Brewery](http://gifbrewery.com/) - Create/edit GIFs.
+- [LocalSR](https://localsr.com/) - Upscale and restore photos and videos with AI models that run on your Mac.
 - [Pixave](http://www.littlehj.com/) - Image organizer.
 - [Wallcat](https://beta.wall.cat/) - New wallpaper everyday.
 
