@@ -199,6 +199,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [MPV](https://mpv.io/)
 - [ScreenFlow](https://www.telestream.net/screenflow/overview.htm)
 - [Claquette](https://www.peakstep.com/claquette/) - Easy-to-use video utility.
+- [AutoZoom](https://autozoom.app/) - Screen recorder that zooms in on every click automatically, with motion blur and AI captions (paid).
 
 ## Write
 
