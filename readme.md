@@ -234,6 +234,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Awesome macOS open source applications 2](https://github.com/jeffreyjackson/mac-apps)
 - [Awesome macOS](https://github.com/iCHAIT/awesome-macOS)
 - [My macOS](https://github.com/nikitavoloboev/my-mac-os) - Curated list of tools & apps.
+- [TopMac](https://topmac.app/) - Hand-curated directory of macOS apps.
 
 [![CC4](https://img.shields.io/badge/license-CC4-0a0a0a.svg?style=flat&colorA=0a0a0a)](https://creativecommons.org/licenses/by/4.0/)
 [![Lists](https://img.shields.io/badge/-more%20lists-0a0a0a.svg?style=flat&colorA=0a0a0a)](https://github.com/learn-anything/curated-lists)
