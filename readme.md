@@ -172,6 +172,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Dropzone 4](https://aptonic.com/)
 - [Feather](https://github.com/lukakerr/feather) - Minimal, lightweight MacOS desktop application to check for regular expression pattern matches.
 - [Gitify](https://github.com/manosim/gitify)
+- [Glass](https://github.com/Ntarasiuk/glass) - Open-source remote desktop for your Mac, used from any browser with about 20 ms of delay.
 - [Hammerspoon](http://www.hammerspoon.org/)
 - [Hummingbird](https://hummingbirdapp.site) - Easily move and resize windows without mouse clicks, from anywhere within a window.
 - [HexFriend](https://github.com/ridiculousfish/HexFiend/) - Fast and clever open source hex editor.
