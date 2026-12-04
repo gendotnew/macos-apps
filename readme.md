@@ -195,6 +195,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Video
 
+- [CamSwitch](https://camswitch.app/) - Record your screen, switch cameras, stream live, and edit recordings on Mac.
 - [IINA](https://github.com/lhc70000/iina)
 - [MPV](https://mpv.io/)
 - [ScreenFlow](https://www.telestream.net/screenflow/overview.htm)
