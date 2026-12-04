@@ -174,6 +174,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Gitify](https://github.com/manosim/gitify)
 - [Hammerspoon](http://www.hammerspoon.org/)
 - [Hummingbird](https://hummingbirdapp.site) - Easily move and resize windows without mouse clicks, from anywhere within a window.
+- [Headroom for Mac](https://headroomapp.shop/?ref=macos-apps-list) - Finds what is filling your disk, including Xcode leftovers, stale `node_modules` and git worktrees left by AI coding agents, and explains each item before you remove it. Free scan, $19 once to clean.
 - [HexFriend](https://github.com/ridiculousfish/HexFiend/) - Fast and clever open source hex editor.
 - [IStat menus](https://bjango.com/mac/istatmenus/)
 - [Kap](https://getkap.co/)
