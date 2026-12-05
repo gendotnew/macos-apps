@@ -162,6 +162,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Bartender](https://www.macbartender.com/) - Organize menu bar apps.
 - [Bearded spice](https://github.com/beardedspice/beardedspice)
 - [Bitbar](https://github.com/matryer/bitbar)
+- [BoltDisplay](https://boltdisplay.com/en/) - Turn an old 5K iMac or spare Mac into a 5K 60Hz external monitor over one Thunderbolt cable with 4:4:4 Crisp Text and native speaker, mic, and camera relay.
 - [Brew](https://brew.sh)
 - [Chronosync](https://www.econtechnologies.com/chronosync/overview.html)
 - [Capty](https://capty.app/) - Lightning-fast screen recordings with a native macOS experience.
