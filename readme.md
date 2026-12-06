@@ -221,6 +221,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Dozer](https://github.com/Mortennn/Dozer) - Hide status bar icons on macOS.
 - [Dictionaries](https://dictionaries.io/) - Translate words without ever opening a dictionary.
 - [Irvue](https://itunes.apple.com/us/app/irvue/id1039633667?mt=12) - Brings thousands of stunning high-resolution photos from Unsplash to your desktop.
+- [Laylakqor](https://github.com/Abbos29/laylakqor) - Menu bar app that lets it snow on the desktop. Snow settles on window tops, can follow real weather and doubles as a focus timer. Free and open source.
 - [GarageSale](https://www.iwascoding.com/GarageSale/) - Make and manage eBay listings.
 - [Diagrams](https://diagrams.app/) - Diagram Editor.
 - [Service Station](https://apps.apple.com/us/app/service-station/id1503136033?mt=12) - Customize Right-Click Menu.
