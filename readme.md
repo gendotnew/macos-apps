@@ -70,6 +70,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Sketch](https://www.sketchapp.com/)
 - [Svgsus](http://www.svgs.us/) - Organize, clean and transform your SVGs.
 - [Type Case](https://itunes.apple.com/us/app/type-case/id994524929?mt=12) - Preview fonts installed on your mac.
+- [Refto](https://refto.one/) - Local-first native macOS visual reference library and moodboard tool with offline visual/color search.
 
 ## Dev tools
 
