@@ -199,6 +199,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [MPV](https://mpv.io/)
 - [ScreenFlow](https://www.telestream.net/screenflow/overview.htm)
 - [Claquette](https://www.peakstep.com/claquette/) - Easy-to-use video utility.
+- [VanishCam](https://github.com/Virtualriotc/Vanish-cam) - Offline open-source virtual camera that lets you vanish from Zoom, Teams, or Google Meet in 3D smoke on a peace sign, namaste, or wave.
 
 ## Write
 
