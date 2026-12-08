@@ -139,6 +139,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Read
 
+- [EazyReader](https://eazyreader.ai) - Markdown reader for the long plans, specs and notes your coding agents write, with Reading Rooms to group them by project. Free for Mac and PC.
 - [iBooks](https://www.apple.com/lae/ibooks/)
 - [MacMD Viewer](https://macmdviewer.com) - Native macOS Markdown viewer with Mermaid diagram support, QuickLook extension, and syntax highlighting.
 - [PDF Expert](https://pdfexpert.com/)
