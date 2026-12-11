@@ -169,6 +169,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Clean my mac 3](https://macpaw.com/cleanmymac)
 - [ClearDisk](https://github.com/bysiber/cleardisk) - macOS menu bar utility that monitors 44+ developer cache paths (Xcode, Docker, npm, pip, Cargo, Homebrew, etc.) and helps reclaim disk space.
 - [Daisy disk](https://daisydiskapp.com/)
+- [DirDeck](https://dirdeck.com/en/) - Native macOS file workspace combining 1–4 split panes, browser-style tabs, fast local search, in-place archive editing, Super Preview, File Mind Map, built-in image/PDF/batch-rename tools, Floating Files, and disk cleanup (7-day free trial).
 - [Dropzone 4](https://aptonic.com/)
 - [Feather](https://github.com/lukakerr/feather) - Minimal, lightweight MacOS desktop application to check for regular expression pattern matches.
 - [Gitify](https://github.com/manosim/gitify)
