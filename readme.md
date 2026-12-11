@@ -148,6 +148,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [iTerm](https://github.com/gnachman/iTerm2)
 - [Kitty](https://github.com/kovidgoyal/kitty) - Cross-platform, fast, feature full, GPU based terminal emulator.
+- [Qeepl](https://github.com/halinskiy/qeepl) - Infinite canvas for terminals and coding agents (Claude Code, Codex), with notes as their task boards.
 
 ## Text Editors
 
