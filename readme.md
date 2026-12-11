@@ -173,6 +173,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Feather](https://github.com/lukakerr/feather) - Minimal, lightweight MacOS desktop application to check for regular expression pattern matches.
 - [Gitify](https://github.com/manosim/gitify)
 - [Hammerspoon](http://www.hammerspoon.org/)
+- [Hey Mac](https://heymacapp.com) - Free, open-source macOS utility for on-device face unlock and selected-app protection.
 - [Hummingbird](https://hummingbirdapp.site) - Easily move and resize windows without mouse clicks, from anywhere within a window.
 - [HexFriend](https://github.com/ridiculousfish/HexFiend/) - Fast and clever open source hex editor.
 - [IStat menus](https://bjango.com/mac/istatmenus/)
