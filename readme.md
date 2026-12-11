@@ -105,6 +105,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Flume](https://flumeapp.com/)
 - [GIF Brewery](http://gifbrewery.com/) - Create/edit GIFs.
 - [Pixave](http://www.littlehj.com/) - Image organizer.
+- [Vaquero](https://github.com/BitWise-0x/Vaquero) - Sorts photos and videos by the people in them, on device.
 - [Wallcat](https://beta.wall.cat/) - New wallpaper everyday.
 
 ## Learn
