@@ -148,6 +148,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [iTerm](https://github.com/gnachman/iTerm2)
 - [Kitty](https://github.com/kovidgoyal/kitty) - Cross-platform, fast, feature full, GPU based terminal emulator.
+- [Tako](https://github.com/alex09x/tako) - Native terminal with a session sidebar, tiled and floating panes, and search across every tab's history.
 
 ## Text Editors
 
