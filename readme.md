@@ -49,6 +49,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [1Password](https://1password.com/)
 - [Hider 2](https://macpaw.com/hider)
+- [Permivault](https://permivault.mundalix.com) - Lock files, folders, and apps with a password or Touch ID, and decide which encrypted files AI tools can read.
 - [Remembear](https://www.remembear.com)
 
 ## Databases
