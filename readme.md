@@ -136,6 +136,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Trello](https://itunes.apple.com/app/trello/id1278508951?ls=1&mt=12)
 - [Taskade](https://taskade.com/) - Simple and sharable task lists, notes and outlines.
 - [Up Next](http://ellen.li/up-next/) - See your day at a glance. Integrated with Google Meet so you can join meetings with ⌘J.
+- [Typing Journal (打字记录)](https://lowpower.me/projects/input-journal/) - Keeps the text you type across apps on your Mac, day by day, so a sentence can be found later from a few words and exported as Markdown.
 
 ## Read
 
