@@ -192,6 +192,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Unclutter](https://unclutterapp.com/)
 - [Mouse Jiggler for Mac](https://mousejigglermac.com) - Prevent Mac from sleep with Mac Mouse Mover.
 - [ZoomShot](https://apps.apple.com/app/zoomshot-live-screen-effect/id6758536367) - Real-time screen zoom, cursor highlight, drawing, and text memo for presentations and recordings.
+- [松鼠截图 F6 (F6 Screenshot)](https://f6.lowpower.me/) - Free screenshot tool for Apple silicon Macs with arrow and text annotation, pattern overlays to hide private details, and multi-select copy from screenshot history.
 
 ## Video
 
