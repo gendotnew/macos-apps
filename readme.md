@@ -40,6 +40,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Airmail](http://airmailapp.com/)
 - [Gitter](https://gitter.im/apps)
+- [Orbit](https://orbitformac.com) - Email client that puts Gmail and Outlook accounts in one Mac window, each with its own sign-in.
 - [Slack](https://slack.com/)
 - [Telegram](https://telegram.org/)
 - [Textual](https://www.codeux.com/textual/)
