@@ -114,6 +114,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Music
 
+- [Glidify](https://glidify.de/) - Native Spotify client for macOS with translated lyrics, 6-band EQ, and local files.
 - [Kaset](https://github.com/sozercan/kaset) - Native YouTube Music client for macOS.
 - [Noizio](http://noiz.io/)
 - [Spotify](https://www.spotify.com/)
