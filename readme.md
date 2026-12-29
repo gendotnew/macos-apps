@@ -197,6 +197,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [IINA](https://github.com/lhc70000/iina)
 - [MPV](https://mpv.io/)
+- [ScreenCameo](https://screencameo.com/) - Native macOS 26 screen recorder and 19-tool screenshot annotator with click auto-zoom, smooth cursor, on-device captions, redaction blur, and multi-ratio exports.
 - [ScreenFlow](https://www.telestream.net/screenflow/overview.htm)
 - [Claquette](https://www.peakstep.com/claquette/) - Easy-to-use video utility.
 
