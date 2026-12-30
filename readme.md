@@ -159,6 +159,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Utilities
 
 - [Alfred](https://www.alfredapp.com/) - Customizable launcher with [many powerful workflows](https://github.com/learn-anything/alfred-workflows#amazing-alfred-workflows-).
+- [Appidge](https://appidge.com) - Send individual apps through your own SOCKS5 or HTTP proxy, connect them directly, or block them.
 - [Bartender](https://www.macbartender.com/) - Organize menu bar apps.
 - [Bearded spice](https://github.com/beardedspice/beardedspice)
 - [Bitbar](https://github.com/matryer/bitbar)
