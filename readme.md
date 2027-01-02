@@ -29,6 +29,8 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Ardour](https://ardour.org) - Record, edit, and mix audio in a production-level environment.
 - [Audio Hijack](https://rogueamoeba.com/audiohijack/) - Record any application's audio, including VoIP calls from Skype, web streams from Safari, and much more.
+- [Mochi](https://github.com/hatif03/mochi) - Free, open-source offline dictation: hold a key, talk, and text is pasted at your cursor. Runs on-device with TinyASR. (Apple Silicon, macOS 15+.)
+
 - [OpenQuack](https://github.com/larryxiao/openquack) - Privacy-first local voice dictation menu bar app powered by WhisperKit.
 
 ## Code
